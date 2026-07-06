@@ -12,7 +12,7 @@ int main(){
         std::cin >> email;
         try{
             check_email(email);
-            x = false;  // Exit loop on valid email
+            x = false;
         } catch(const std::exception& e){
             std::cout << "email is invalid format, enter another email\n";
         }
